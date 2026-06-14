@@ -50,5 +50,5 @@ require (
 	golang.org/x/net v0.0.0-20210428140749-89ef3d95e781
 	golang.org/x/sync v0.0.0-20210220032951-036812b2e83c
 	google.golang.org/grpc/examples v0.0.0-20210823233914-c361e9ea1646 // indirect
-	google.golang.org/protobuf v1.26.0
+	google.golang.org/protobuf v1.33.0
 )
